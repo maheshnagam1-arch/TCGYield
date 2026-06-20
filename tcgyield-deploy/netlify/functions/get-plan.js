@@ -57,3 +57,5 @@ exports.handler = async (event) => {
     }),
   };
 };
+[[plugins]]
+  package = "@netlify/plugin-functions-install-core"
